@@ -1,0 +1,301 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    color: #333;
+    line-height: 1.6;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0, 0,0.05);
+}
+
+.navbar{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 1.8rem;
+    font-weight: 600;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar ul li a{
+    font-weight: 500;
+    color: #333;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover{
+    color: #2575fc;
+}
+
+.hero{
+    height: 100vh;
+    background: linear-gradient(rgba(50,0,100,0.5), rgba(0,0, 80, 0.5)),
+    url("Product\ land.jpg");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero h1{
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.btn{
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: white;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    opacity: 0.85;
+    transform: translateY(-3px);
+}
+
+.feature-section{
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.feature-section h2{
+    font-size: 2rem;
+    margin-bottom: 50px;
+    color: #2575fc;
+}
+
+.feature-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-card{
+    background: #f5f5ff;
+    padding: 30px 20px;
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover{
+    transform: translateY(-8px);
+}
+
+.feature-card i{
+    font-size: 2rem;
+    color: #6a11cb;
+    margin-bottom: 15px;
+}
+
+.feature-card h3{
+    margin: 10px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.price-section h2{
+    font-size: 2rem;
+    margin-bottom: 50px;
+    color: #2575fc;
+}
+
+.price-section{
+    padding: 80px 20px;
+    text-align: center;
+}
+
+
+.pricing-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card{
+    background: #f0f0ff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    max-width: 280px;
+    flex: 1;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0, 0.15);
+}
+
+.card h3{
+    color: #2575fc;
+    margin-bottom: 10px;
+}
+
+.card .price{
+    font-size: 2rem;
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.card ul{
+    list-style: none;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.card ul li{
+    padding: 5px 0;
+}
+
+.card .btn{
+    display: inline-block;
+}
+
+.testimonial-section h2{
+    padding: 30px 20px;
+    text-align: center;
+    color: #2575fc;
+    
+}
+
+.testimonial-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.testimonial{
+    background: #f5f5ff;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 300px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+.testimonial img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 15px;
+}
+
+.testimonial strong{
+    display: block;
+    margin-top: 10px;
+    color: #6a11cb;
+}
+
+.cta{
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: white;
+}
+
+.cta h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.cta .btn{
+    background: white;
+    color: #2575fc;
+}
+
+.cta .btn:hover{
+    background: #f1f1f1;
+}
+
+footer{
+    padding: 20px;
+    text-align: center;
+    background: #222;
+    color: white;
+    font-size: 0.9rem;
+}
+
+footer .contact{
+    margin-top: 10px;
+}
+
+footer .contact a{
+    margin: 0 8px;
+    color: white;
+    transition: color 0.3s;
+}
+
+footer .contact a:hover{
+    color: #6a11cb;
+}
+
+@media (max-width:768px){
+    .hero h1{
+        font-size: 2.2rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+    }
+
+    .feature-container, .pricing-container, .testimonial-container{
+        flex-direction: column;
+        align-items: center;
+    }
+}
